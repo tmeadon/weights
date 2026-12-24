@@ -21,7 +21,8 @@ servers:
 # Don't use this when deploying to multiple web servers (then you have to terminate SSL at your load balancer).
 #
 proxy:
-  ssl: true
+  ssl: false
+  forward_headers: true
   host: weights.meadon.net
   # Keep Cloudflare proxy (orange cloud) OFF for first deploy so Let's Encrypt can issue certs.
 
