@@ -1,7 +1,7 @@
 ## Repository Guide For Agents
 
 This repository is a small Rails 8.1 application named `weights`.
-It uses Ruby 3.4.7, SQLite, Minitest, Importmap, Turbo, Stimulus, RuboCop Omakase, Brakeman, and Bundler Audit.
+It uses Ruby 4.0.10, SQLite, Minitest, Importmap, Turbo, Stimulus, RuboCop Omakase, Brakeman, and Bundler Audit.
 There is no Node-based build pipeline in the repo today.
 
 ## Source Of Truth
@@ -21,7 +21,7 @@ There is no Node-based build pipeline in the repo today.
 
 ## Environment
 
-- Ruby version: `ruby-3.4.7`
+- Ruby version: `ruby-4.0.10`
 - Rails version: `8.1.x`
 - Database: SQLite (`storage/development.sqlite3`, `storage/test.sqlite3`)
 - Test framework: Minitest
